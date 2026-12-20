@@ -2,13 +2,13 @@
 
 Welcome to my GitHub profile! 🚀
 
-I'm a **Web Application Development (DAW)** student specializing in **Big Data, Artificial Intelligence, and Automation**. I love building data pipelines, exploring cloud architectures, and automating workflows to solve real-world problems.
+I'm a full-stack Daw student specializing in **Big Data, AI and Automation**. I love building data pipelines, exploring cloud architectures and automating workflows to solve bussiness problems.
 
 ---
 
 ### 🔭 What I'm currently working on
 * Building cloud-based data projects (like my **AWS Big Data** batch/reconciliation pipelines).
-* Learning and applying **AI & Automation** tools to optimize development and data processes.
+* Learning and applying **AI & Automation**, **Machine Learning** and **Agentic** tools to optimize development and data processes.
 * Practicing clean workflows with **Git & GitHub** across macOS and Windows.
 
 ### 🛠️ Tech Stack & Tools
@@ -22,12 +22,6 @@ I'm a **Web Application Development (DAW)** student specializing in **Big Data, 
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</p>
-
-### 📊 GitHub Stats
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=RuthMoyaD&show_icons=true&theme=tokyonight" alt="Ruth's GitHub stats" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RuthMoyaD&layout=compact&theme=tokyonight" alt="Top Languages" height="150"/>
 </p>
 
 ---
