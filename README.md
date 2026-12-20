@@ -9,7 +9,6 @@ I'm a full-stack Daw student specializing in **Big Data, AI and Automation**. I 
 ### 🔭 What I'm currently working on
 * Building cloud-based data projects (like my **AWS Big Data** batch/reconciliation pipelines).
 * Learning and applying **AI & Automation**, **Machine Learning** and **Agentic** tools to optimize development and data processes.
-* Practicing clean workflows with **Git & GitHub** across macOS and Windows.
 
 ### 🛠️ Tech Stack & Tools
 <p align="left">
