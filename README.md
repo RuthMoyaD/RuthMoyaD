@@ -7,7 +7,7 @@ I'm a full-stack DAW student specializing in **Big Data, AI and Automation**. I 
 ---
 
 ### 🔭 What I'm currently working on
-* Building cloud-based and local Big Data projects.
+* Building cloud-based and local **Big Data** projects.
 * Learning and applying **Automation** tools to optimize data processes.
 
 ### 🛠️ Tech Stack & Tools
