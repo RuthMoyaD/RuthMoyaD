@@ -16,7 +16,9 @@ I'm a full-stack DAW student specializing in **Big Data, AI and Automation**. I 
   <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
   <img src="https://img.shields.io/badge/PySpark-3.5.3-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-S3-569A31?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AWS-Glue-8C4FFF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AWS-Athena-FF9900?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Big%20Data-FF6F00?style=for-the-badge&logo=apache-spark&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux-WSL2-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
@@ -24,6 +26,7 @@ I'm a full-stack DAW student specializing in **Big Data, AI and Automation**. I 
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
 </p>
+
 
 ---
 
